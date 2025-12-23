@@ -2,16 +2,19 @@
 
 # 🎮 G Pac
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" width="90" alt="Python Logo"/>
-
-<p>
 <a href="https://www.reddit.com/r/Python/" target="_blank">
-<b>Built with Python</b>
+  <img 
+    src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" 
+    width="90" 
+    alt="Python Logo"
+    style="filter: drop-shadow(4px 4px 0px #000);"
+  />
 </a>
-</p>
 
-A small retro maze game made with Pygame.  
-Built purely because I was bored and wanted to make something fun.
+<p><b>Built with Python & Pygame</b></p>
+
+A small retro maze game made for fun.  
+Created simply because I was bored and wanted to build something arcade-style.
 
 </div>
 
@@ -19,58 +22,54 @@ Built purely because I was bored and wanted to make something fun.
 
 ## 📸 Screenshots
 
-> Make sure `ui1.jpg` and `ui2.jpg` are in the root of the repository.
+> Images are located in the `asset/` folder.
 
 <p align="center">
-  <img src="./ui1.jpg" width="48%" />
-  <img src="./ui2.jpg" width="48%" />
+  <img src="./asset/ui1.jpg" width="48%" />
+  <img src="./asset/ui2.jpg" width="48%" />
 </p>
 
 ---
 
 ## 🕹️ About the Game
 
-**G Pac** is a Pac-Man–inspired arcade game with tile-based movement and a dark retro look.
+**G Pac** is a Pac-Man–inspired maze game with grid-based movement and a dark retro aesthetic.
 
 - The player moves forward automatically
-- You turn using the arrow keys
-- Eat all dots to clear the level
-- Avoid ghosts or the game restarts
-- 15 progressively harder levels
-- More enemies appear as levels increase
-
-The game restarts automatically when you win or lose.
+- Direction changes only at tile centers
+- Eat all dots to clear a level
+- Touching a ghost ends the game
+- The game restarts automatically on win or loss
+- Includes **15 progressively harder levels**
 
 ---
 
 ## 👻 Enemies
 
-The maze is populated with multiple ghosts, each behaving slightly differently:
+The maze contains multiple ghosts with different movement styles:
 
-- **Chase** – follows you directly  
-- **Ambush** – tries to cut you off  
+- **Chase** – follows the player directly  
+- **Ambush** – attempts to cut off movement  
 - **Roam** – moves unpredictably  
 - **Pressure** – controls central paths  
 
-All enemies move on a grid and only change direction at tile centers.
+All enemies move tile-by-tile and only turn at tile centers.
 
 ---
 
 ## 🎭 Characters
 
-Choose your character from the main menu:
+Selectable from the main menu:
 
-- **Classic** – Yellow, balanced
-- **Neon Mint** – Slightly faster
-- **Violet Rush** – Stylish and smooth
+- **Classic** – Yellow, balanced gameplay  
+- **Neon Mint** – Slightly faster movement  
+- **Violet Rush** – Smooth and stylish  
 
-Runners
-
-Each character has a small gameplay feel difference.
+Each character has a subtle gameplay feel difference.
 
 ---
 
-## 📋 Menu
+## 📋 Menu Features
 
 - Start Game
 - Character Select
@@ -86,7 +85,7 @@ The menu uses a simple **3D-style button UI** with a clean dark theme.
 - Retro arcade-style sound effects
 - Background hum
 - No external audio files
-- All sounds generated in code
+- All sounds generated procedurally
 
 ---
 
