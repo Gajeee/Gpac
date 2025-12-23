@@ -14,15 +14,13 @@
 <p><b>Built with Python & Pygame</b></p>
 
 A small retro maze game made for fun.  
-Created simply because I was bored and wanted to build something arcade-style.
+Low effort, pretty beta, and built mainly because I was bored.
 
 </div>
 
 ---
 
 ## 📸 Screenshots
-
-> Images are located in the `asset/` folder.
 
 <p align="center">
   <img src="./asset/ui1.jpg" width="48%" />
@@ -33,7 +31,7 @@ Created simply because I was bored and wanted to build something arcade-style.
 
 ## 🕹️ About the Game
 
-**G Pac** is a Pac-Man–inspired maze game with grid-based movement and a dark retro aesthetic.
+**G Pac** is a Pac-Man–inspired maze game with grid-based movement and a dark retro look.
 
 - The player moves forward automatically
 - Direction changes only at tile centers
@@ -42,14 +40,16 @@ Created simply because I was bored and wanted to build something arcade-style.
 - The game restarts automatically on win or loss
 - Includes **15 progressively harder levels**
 
+This is a **low-effort prototype / beta build**, not a polished release.
+
 ---
 
 ## 👻 Enemies
 
 The maze contains multiple ghosts with different movement styles:
 
-- **Chase** – follows the player directly  
-- **Ambush** – attempts to cut off movement  
+- **Chase** – follows the player  
+- **Ambush** – tries to cut you off  
 - **Roam** – moves unpredictably  
 - **Pressure** – controls central paths  
 
@@ -61,20 +61,20 @@ All enemies move tile-by-tile and only turn at tile centers.
 
 Selectable from the main menu:
 
-- **Classic** – Yellow, balanced gameplay  
-- **Neon Mint** – Slightly faster movement  
+- **Classic** – Yellow, balanced  
+- **Neon Mint** – Slightly faster  
 - **Violet Rush** – Smooth and stylish  
 
-Each character has a subtle gameplay feel difference.
+Each character has small gameplay differences.
 
 ---
 
 ## 📋 Menu Features
 
-- Start Game
-- Character Select
-- Settings (Sound / Volume)
-- Quit
+- Start Game  
+- Character Select  
+- Settings (Sound / Volume)  
+- Quit  
 
 The menu uses a simple **3D-style button UI** with a clean dark theme.
 
@@ -82,10 +82,10 @@ The menu uses a simple **3D-style button UI** with a clean dark theme.
 
 ## 🔊 Sound
 
-- Retro arcade-style sound effects
-- Background hum
-- No external audio files
-- All sounds generated procedurally
+- Retro arcade-style sound effects  
+- Background hum  
+- No external audio files  
+- All sounds generated procedurally  
 
 ---
 
