@@ -1,36 +1,58 @@
+<div align="center">
+
 # 🎮 G Pac
 
-A retro-inspired maze game built with **Pygame**, where you guide G Pac through neon corridors, eat all the dots, and avoid ghosts that get smarter and faster as levels progress.
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" width="90" alt="Python Logo"/>
 
-I made this game **just because I was bored** and wanted to build something fun and old-school.
+<p>
+<a href="https://www.reddit.com/r/Python/" target="_blank">
+<b>Built with Python</b>
+</a>
+</p>
 
-![Gameplay](ui1.jpg)
-![Menu](ui2.jpg)
+A small retro maze game made with Pygame.  
+Built purely because I was bored and wanted to make something fun.
+
+</div>
 
 ---
 
-## 🕹️ Gameplay
+## 📸 Screenshots
 
-- You play as **G Pac**, a circular character that **automatically moves forward**
-- Use **arrow keys** to change direction (turns only work at tile centers)
-- Eat all the white dots to clear each level
-- Avoid ghosts — touching one means **game over**
-- The game **automatically restarts** when you win or lose
-- Progress through **15 increasingly challenging levels**
+> Make sure `ui1.jpg` and `ui2.jpg` are in the root of the repository.
+
+<p align="center">
+  <img src="./ui1.jpg" width="48%" />
+  <img src="./ui2.jpg" width="48%" />
+</p>
+
+---
+
+## 🕹️ About the Game
+
+**G Pac** is a Pac-Man–inspired arcade game with tile-based movement and a dark retro look.
+
+- The player moves forward automatically
+- You turn using the arrow keys
+- Eat all dots to clear the level
+- Avoid ghosts or the game restarts
+- 15 progressively harder levels
 - More enemies appear as levels increase
+
+The game restarts automatically when you win or lose.
 
 ---
 
 ## 👻 Enemies
 
-The game features **multiple ghost enemies**, each with different movement styles:
+The maze is populated with multiple ghosts, each behaving slightly differently:
 
-- **Chase** – follows the player directly  
-- **Ambush** – tries to cut the player off  
+- **Chase** – follows you directly  
+- **Ambush** – tries to cut you off  
 - **Roam** – moves unpredictably  
-- **Pressure** – controls central areas of the maze  
+- **Pressure** – controls central paths  
 
-All ghosts move on a grid and only change direction at tile centers, similar to classic arcade behavior.
+All enemies move on a grid and only change direction at tile centers.
 
 ---
 
@@ -38,41 +60,33 @@ All ghosts move on a grid and only change direction at tile centers, similar to 
 
 Choose your character from the main menu:
 
-- **Classic** – Yellow, balanced speed  
-- **Neon Mint** – Slightly faster  
-- **Violet Rush** – Stylish with subtle speed variation  
+- **Classic** – Yellow, balanced
+- **Neon Mint** – Slightly faster
+- **Violet Rush** – Stylish and smooth
+
+Runners
+
+Each character has a small gameplay feel difference.
 
 ---
 
-## 📋 Menu Features
+## 📋 Menu
 
-- **Start Game**
-- **Character Select**
-- **Settings**
-  - Toggle sound on/off
-  - Adjust volume
-- **Quit**
+- Start Game
+- Character Select
+- Settings (Sound / Volume)
+- Quit
 
-The menu uses a **3D-style button UI** with a dark retro theme.
+The menu uses a simple **3D-style button UI** with a clean dark theme.
 
 ---
 
 ## 🔊 Sound
 
-- Retro-style sound effects
+- Retro arcade-style sound effects
 - Background hum
-- No external sound files required (all sounds are generated in code)
-
----
-
-## 🛠️ Tech Details
-
-- **Language:** Python  
-- **Library:** Pygame  
-- **Single-file project**
-- Tile-based movement (no wall clipping)
-- Deterministic maze generation
-- Smooth 60 FPS gameplay
+- No external audio files
+- All sounds generated in code
 
 ---
 
